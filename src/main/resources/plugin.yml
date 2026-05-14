@@ -1,0 +1,24 @@
+name: AstroJoinLeave
+version: 1.0.0
+main: com.astroworld.astrojoinleave.AstroJoinLeave
+api-version: '1.20'
+author: Astroworld
+description: Custom join and leave messages with per-group support and welcome titles
+website: https://astroworldmc.com
+
+commands:
+  jl:
+    description: Reload join/leave config
+    usage: /<command> reload
+    permission: astrojl.reload
+
+permissions:
+  astrojl.reload:
+    description: Allows reloading join/leave config
+    default: op
+  astrojl.vip:
+    description: VIP join/leave message group
+    default: false
+  astrojl.mvp:
+    description: MVP join/leave message group
+    default: false

@@ -1,0 +1,37 @@
+# AstroJoinLeave Configuration
+# https://astroworldmc.com
+
+# Default join message
+# %player% = player name, %online% = online count
+join-message: "&a+ &7%player% joined the server"
+
+# Default leave message
+leave-message: "&c- &7%player% left the server"
+
+# First-join message (shown when a player joins for the very first time)
+first-join-message: "&6&l>> &eWelcome &b%player% &eto Astroworld for the first time! &6&l<<"
+
+# Per-permission group join messages (first match wins)
+# Format: permission.node: "message"
+group-join-messages:
+  astrojl.mvp: "&6[MVP] &a+ &e%player% &7joined the server"
+  astrojl.vip: "&b[VIP] &a+ &b%player% &7joined the server"
+
+# Per-permission group leave messages (first match wins)
+group-leave-messages:
+  astrojl.mvp: "&6[MVP] &c- &e%player% &7left the server"
+  astrojl.vip: "&b[VIP] &c- &b%player% &7left the server"
+
+# Title shown to the player on join
+title:
+  enabled: true
+  title: "&6Welcome!"
+  subtitle: "&7Enjoy your stay on &bAstroworld"
+  fade-in: 10
+  stay: 40
+  fade-out: 10
+
+# Actionbar shown to the player on join
+actionbar:
+  enabled: true
+  text: "&aWelcome to Astroworld, &f%player%&a!"
